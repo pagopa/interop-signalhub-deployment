@@ -7,7 +7,7 @@ configmap:
   DATALAKE_STORAGE_BUCKET: "interop-datalake-exports-{{.Values.namespace}}"
 
 cronjob:
-  suspend: false
+  suspend: true
   schedule: "0 3 * * *"
   concurrencyPolicy: "Forbid"
   activeDeadlineSeconds: null
