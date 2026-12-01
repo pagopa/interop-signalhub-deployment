@@ -1,7 +1,7 @@
 name: "signalhub-be-datalake-data-exporter"
 
 serviceAccount:
-  roleArn: "arn:aws:iam::{{.Values.local.awsAccountId}}:role/interop-be-datalake-data-exporter-{{.Values.namespace}}"
+  roleArn: "arn:aws:iam::{{.Values.local.awsAccountId}}:role/signalhub-be-datalake-data-exporter-{{.Values.namespace}}"
 
 configmap:
   DATALAKE_STORAGE_BUCKET: "interop-datalake-exports-{{.Values.namespace}}"
