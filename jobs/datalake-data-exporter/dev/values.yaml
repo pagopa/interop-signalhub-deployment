@@ -4,7 +4,7 @@ serviceAccount:
   roleArn: "arn:aws:iam::{{.Values.local.awsAccountId}}:role/signalhub-be-datalake-data-exporter-{{.Values.namespace}}"
 
 configmap:
-  DATALAKE_STORAGE_BUCKET: "interop-datalake-exports-{{.Values.namespace}}"
+  DATALAKE_STORAGE_BUCKET: "signalhub-datalake-exports-{{.Values.namespace}}"
 
 cronjob:
   suspend: true
