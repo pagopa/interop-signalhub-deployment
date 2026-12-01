@@ -1,4 +1,4 @@
-name: "datalake-data-exporter"
+name: "signalhub-be-datalake-data-exporter"
 
 serviceAccount:
   roleArn: "arn:aws:iam::{{.Values.local.awsAccountId}}:role/interop-be-datalake-data-exporter-{{.Values.namespace}}"
