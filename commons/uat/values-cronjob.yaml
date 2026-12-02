@@ -1,5 +1,9 @@
 namespace: "uat"
 
+local:
+  awsAccountId: "654654262692"
+  env: "uat"
+
 cronjob:
   image:
     repositoryPrefix: "058264142001.dkr.ecr.eu-south-1.amazonaws.com"

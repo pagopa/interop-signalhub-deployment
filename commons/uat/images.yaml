@@ -20,3 +20,5 @@ images:
   jobs:
     batch-cleanup:
       tag: "1.1.1-RC1"
+    datalake-data-exporter:
+      tag: "1.1.1-RC1"
