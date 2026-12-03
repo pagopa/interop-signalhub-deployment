@@ -1,9 +1,5 @@
 namespace: "prod"
 
-local:
-  awsAccountId: "058264142001"
-  env: "prod"
-  
 cronjob:
   image:
     repositoryPrefix: "058264142001.dkr.ecr.eu-south-1.amazonaws.com"

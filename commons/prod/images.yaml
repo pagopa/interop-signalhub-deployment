@@ -20,5 +20,3 @@ images:
   jobs:
     batch-cleanup:
       tag: "1.1.2"
-    datalake-data-exporter:
-      tag: "1.1.2"
